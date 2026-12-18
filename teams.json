@@ -496,6 +496,11 @@
     "estadio": null,
     "alias": []
   },
+  "Real Ávila": {
+    "sigla": "AVI",
+    "estadio": "Estadio Municipal Adolfo Suárez",
+    "alias": ["Ávila"]
+  },
   "Juventus": {
     "sigla": "JUV",
     "estadio": null,
