@@ -1,4 +1,4 @@
-Última ejecución: 2026-12-18T10:22:23+00:00
+Última ejecución: 2026-12-18T11:06:35+00:00
 Partidos en el calendario: 30 (6 próximos)
 Partido confirmado más lejano: RSO - RMA | SCE (03/02/2027)
-Calendario modificado en esta ejecución: no
+Calendario modificado en esta ejecución: sí
