@@ -124,6 +124,30 @@ def team_info(name: str, teams: dict):
     return teams.get(norm(name))
 
 
+VENUE_STOPWORDS = {
+    "estadio", "estadi", "estadium", "stadium", "stadio", "stade", "stadion", "stadyumu", "arena", "park",
+    "campo", "campos", "sport", "municipal", "nuevo", "new", "the", "de", "del", "la", "el", "los", "las",
+}
+
+
+def venue_words(name: str) -> set:
+    return {w for w in norm(name).split() if len(w) >= 4 and w not in VENUE_STOPWORDS}
+
+
+def choose_venue(web_venue: str, home_stadium):
+    """
+    Nombre corto del JSON si el partido es en el campo del equipo local;
+    nombre de la web si es en sede neutral (finales, Supercopa, Shakhtar...) o el local no tiene estadio en el JSON.
+    """
+    if not home_stadium:
+        return web_venue
+    if not web_venue:
+        return home_stadium
+    if venue_words(web_venue) & venue_words(home_stadium):
+        return home_stadium
+    return web_venue
+
+
 def team_code(name: str, teams: dict, warnings: list):
     info = team_info(name, teams)
     if info:
@@ -182,9 +206,8 @@ def build_events(items, codes, warnings):
         home = m["homeTeam"]["name"]
         away = m["awayTeam"]["name"]
         summary = f"{team_code(home, codes, warnings)} - {team_code(away, codes, warnings)} | {code}"
-        venue = (m.get("venue") or {}).get("name") or ""
-        if not venue:  # la web no trae estadio: usamos el del equipo local
-            venue = (team_info(home, codes) or {}).get("estadio") or ""
+        web_venue = (m.get("venue") or {}).get("name") or ""
+        venue = choose_venue(web_venue, (team_info(home, codes) or {}).get("estadio"))
 
         week = m.get("week")
         desc_parts = [f"{home} - {away}", comp.get("name") or code]
