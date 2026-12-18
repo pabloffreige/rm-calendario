@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario Real Madrid</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; max-width: 520px; margin: 48px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 24px; margin-bottom: 4px; }
+  p.sub { color: #666; margin-top: 0; }
+  a.btn { display: block; text-align: center; background: #1a1a1a; color: #fff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: 600; margin: 24px 0 12px; }
+  code { background: #f2f2f2; padding: 2px 6px; border-radius: 4px; word-break: break-all; font-size: 13px; }
+  ol { padding-left: 20px; }
+</style>
+</head>
+<body>
+  <h1>Calendario Real Madrid</h1>
+  <p class="sub">Primer equipo: Liga, Copa del Rey, Champions, Supercopas y Mundial de Clubes. Solo partidos con fecha y hora confirmadas, con aviso una hora antes.</p>
+  <a class="btn" id="sub" href="#">Suscribirme desde el iPhone</a>
+  <p>Si el botón no funciona, en el iPhone ve a <b>Ajustes &gt; Apps &gt; Calendario &gt; Cuentas de calendario &gt; Añadir cuenta &gt; Otra &gt; Añadir calendario suscrito</b> y pega esta dirección:</p>
+  <p><code id="url"></code></p>
+  <p>Para que suene el aviso de una hora antes, desactiva <b>"Eliminar alertas"</b> al suscribirte.</p>
+<script>
+  var base = location.href.replace(/[^/]*$/, "") + "realmadrid.ics";
+  document.getElementById("url").textContent = base;
+  document.getElementById("sub").href = base.replace(/^https?:/, "webcal:");
+</script>
+</body>
+</html>

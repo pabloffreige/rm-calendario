@@ -1,0 +1,608 @@
+{
+  "_nota": "sigla: 3 letras del título del evento. estadio: solo se usa si la web del Madrid no trae el estadio del partido. alias: otras formas en que puede aparecer el nombre.",
+  "Real Madrid": {
+    "sigla": "RMA",
+    "estadio": "Estadio Santiago Bernabéu",
+    "alias": []
+  },
+  "Alavés": {
+    "sigla": "ALA",
+    "estadio": "Estadio de Mendizorroza",
+    "alias": [
+      "Deportivo Alavés"
+    ]
+  },
+  "Athletic Club": {
+    "sigla": "ATH",
+    "estadio": "San Mamés",
+    "alias": [
+      "Athletic",
+      "Athletic Bilbao"
+    ]
+  },
+  "Atlético de Madrid": {
+    "sigla": "ATM",
+    "estadio": "Metropolitano",
+    "alias": [
+      "Atlético",
+      "Atlético Madrid",
+      "Atletico de Madrid"
+    ]
+  },
+  "Barcelona": {
+    "sigla": "FCB",
+    "estadio": "Spotify Camp Nou",
+    "alias": [
+      "FC Barcelona"
+    ]
+  },
+  "Celta de Vigo": {
+    "sigla": "CEL",
+    "estadio": "Estadio Abanca-Balaídos",
+    "alias": [
+      "Celta",
+      "RC Celta"
+    ]
+  },
+  "Deportivo": {
+    "sigla": "DEP",
+    "estadio": "Estadio Abanca-Riazor",
+    "alias": [
+      "Deportivo de La Coruña",
+      "Deportivo de A Coruña",
+      "RC Deportivo"
+    ]
+  },
+  "Elche": {
+    "sigla": "ELC",
+    "estadio": "Estadio Manuel Martínez Valero",
+    "alias": [
+      "Elche CF"
+    ]
+  },
+  "Espanyol": {
+    "sigla": "ESP",
+    "estadio": "RCDE Stadium",
+    "alias": [
+      "RCD Espanyol"
+    ]
+  },
+  "Getafe": {
+    "sigla": "GET",
+    "estadio": "Estadio Coliseum",
+    "alias": [
+      "Getafe CF"
+    ]
+  },
+  "Levante": {
+    "sigla": "LEV",
+    "estadio": "Estadio Ciudad de Valencia",
+    "alias": [
+      "Levante UD"
+    ]
+  },
+  "Málaga": {
+    "sigla": "MAL",
+    "estadio": "Estadio La Rosaleda",
+    "alias": [
+      "Málaga CF"
+    ]
+  },
+  "Osasuna": {
+    "sigla": "OSA",
+    "estadio": "Estadio El Sadar",
+    "alias": [
+      "CA Osasuna"
+    ]
+  },
+  "Racing de Santander": {
+    "sigla": "RAC",
+    "estadio": "Campos de Sport de El Sardinero",
+    "alias": [
+      "Racing",
+      "Real Racing Club"
+    ]
+  },
+  "Rayo Vallecano": {
+    "sigla": "RAY",
+    "estadio": "Estadio de Vallecas",
+    "alias": [
+      "Rayo"
+    ]
+  },
+  "Real Betis": {
+    "sigla": "BET",
+    "estadio": "Estadio La Cartuja",
+    "alias": [
+      "Betis"
+    ]
+  },
+  "Real Sociedad": {
+    "sigla": "RSO",
+    "estadio": "Anoeta",
+    "alias": [
+      "Reale Arena"
+    ]
+  },
+  "Sevilla": {
+    "sigla": "SEV",
+    "estadio": "Ramón Sánchez-Pizjuán",
+    "alias": [
+      "Sevilla FC"
+    ]
+  },
+  "Valencia": {
+    "sigla": "VAL",
+    "estadio": "Estadio de Mestalla",
+    "alias": [
+      "Valencia CF"
+    ]
+  },
+  "Villarreal": {
+    "sigla": "VIL",
+    "estadio": "Estadio de la Cerámica",
+    "alias": [
+      "Villarreal CF"
+    ]
+  },
+  "Paris Saint-Germain": {
+    "sigla": "PSG",
+    "estadio": "Parc des Princes",
+    "alias": [
+      "PSG",
+      "París Saint-Germain"
+    ]
+  },
+  "Arsenal": {
+    "sigla": "ARS",
+    "estadio": "Emirates Stadium",
+    "alias": []
+  },
+  "Aston Villa": {
+    "sigla": "AVL",
+    "estadio": "Villa Park",
+    "alias": []
+  },
+  "Manchester City": {
+    "sigla": "MCI",
+    "estadio": "Etihad Stadium",
+    "alias": [
+      "Man City"
+    ]
+  },
+  "Manchester United": {
+    "sigla": "MUN",
+    "estadio": "Old Trafford",
+    "alias": [
+      "Man United",
+      "Man Utd"
+    ]
+  },
+  "Liverpool": {
+    "sigla": "LIV",
+    "estadio": "Anfield",
+    "alias": []
+  },
+  "Inter": {
+    "sigla": "INT",
+    "estadio": "San Siro",
+    "alias": [
+      "Inter de Milán",
+      "Inter Milan",
+      "Internazionale"
+    ]
+  },
+  "Napoli": {
+    "sigla": "NAP",
+    "estadio": "Stadio Diego Armando Maradona",
+    "alias": [
+      "Nápoles",
+      "SSC Napoli"
+    ]
+  },
+  "Roma": {
+    "sigla": "ROM",
+    "estadio": "Stadio Olimpico",
+    "alias": [
+      "AS Roma"
+    ]
+  },
+  "Como": {
+    "sigla": "COM",
+    "estadio": "Stadio Giuseppe Sinigaglia",
+    "alias": [
+      "Como 1907"
+    ]
+  },
+  "Bayern Múnich": {
+    "sigla": "BAY",
+    "estadio": "Allianz Arena",
+    "alias": [
+      "Bayern",
+      "Bayern Munich",
+      "Bayern München",
+      "FC Bayern"
+    ]
+  },
+  "Borussia Dortmund": {
+    "sigla": "BVB",
+    "estadio": "Signal Iduna Park",
+    "alias": [
+      "Dortmund"
+    ]
+  },
+  "RB Leipzig": {
+    "sigla": "RBL",
+    "estadio": "Red Bull Arena",
+    "alias": [
+      "Leipzig"
+    ]
+  },
+  "Stuttgart": {
+    "sigla": "VFB",
+    "estadio": "MHPArena",
+    "alias": [
+      "VfB Stuttgart"
+    ]
+  },
+  "Lens": {
+    "sigla": "RCL",
+    "estadio": "Stade Bollaert-Delelis",
+    "alias": [
+      "RC Lens"
+    ]
+  },
+  "Lille": {
+    "sigla": "LIL",
+    "estadio": "Stade Pierre-Mauroy",
+    "alias": [
+      "LOSC",
+      "Lille OSC"
+    ]
+  },
+  "PSV Eindhoven": {
+    "sigla": "PSV",
+    "estadio": "Philips Stadion",
+    "alias": [
+      "PSV"
+    ]
+  },
+  "Feyenoord": {
+    "sigla": "FEY",
+    "estadio": "De Kuip",
+    "alias": []
+  },
+  "Oporto": {
+    "sigla": "POR",
+    "estadio": "Estádio do Dragão",
+    "alias": [
+      "Porto",
+      "FC Porto"
+    ]
+  },
+  "Sporting de Portugal": {
+    "sigla": "SCP",
+    "estadio": "Estádio José Alvalade",
+    "alias": [
+      "Sporting CP",
+      "Sporting de Lisboa",
+      "Sporting"
+    ]
+  },
+  "Club Brujas": {
+    "sigla": "BRU",
+    "estadio": "Jan Breydelstadion",
+    "alias": [
+      "Brujas",
+      "Club Brugge",
+      "Brugge"
+    ]
+  },
+  "Slavia Praga": {
+    "sigla": "SLA",
+    "estadio": "Fortuna Arena",
+    "alias": [
+      "Slavia Prague",
+      "SK Slavia Praha",
+      "Slavia"
+    ]
+  },
+  "Galatasaray": {
+    "sigla": "GAL",
+    "estadio": "RAMS Park",
+    "alias": []
+  },
+  "Shakhtar Donetsk": {
+    "sigla": "SHA",
+    "estadio": null,
+    "alias": [
+      "Shakhtar"
+    ]
+  },
+  "Viking": {
+    "sigla": "VIK",
+    "estadio": "Viking Stadion",
+    "alias": [
+      "Viking FK"
+    ]
+  },
+  "AEK Atenas": {
+    "sigla": "AEK",
+    "estadio": "Allwyn Arena",
+    "alias": [
+      "AEK Athens",
+      "AEK"
+    ]
+  },
+  "LASK": {
+    "sigla": "LAS",
+    "estadio": "Raiffeisen Arena",
+    "alias": [
+      "LASK Linz"
+    ]
+  },
+  "Slovan Bratislava": {
+    "sigla": "SLO",
+    "estadio": "Tehelné pole",
+    "alias": [
+      "Slovan"
+    ]
+  },
+  "Sabah": {
+    "sigla": "SAB",
+    "estadio": "Bank Respublika Arena",
+    "alias": [
+      "Sabah FK"
+    ]
+  },
+  "Fenerbahçe": {
+    "sigla": "FEN",
+    "estadio": "Chobani Stadyumu",
+    "alias": [
+      "Fenerbahce",
+      "Şükrü Saracoğlu"
+    ]
+  },
+  "Bodø/Glimt": {
+    "sigla": "BOD",
+    "estadio": "Aspmyra Stadion",
+    "alias": [
+      "Bodo/Glimt",
+      "Bodø Glimt",
+      "Bodo Glimt"
+    ]
+  },
+  "Girona": {
+    "sigla": "GIR",
+    "estadio": null,
+    "alias": [
+      "Girona FC"
+    ]
+  },
+  "Mallorca": {
+    "sigla": "MLL",
+    "estadio": null,
+    "alias": [
+      "RCD Mallorca"
+    ]
+  },
+  "Real Oviedo": {
+    "sigla": "OVI",
+    "estadio": null,
+    "alias": [
+      "Oviedo"
+    ]
+  },
+  "Real Valladolid": {
+    "sigla": "VLL",
+    "estadio": null,
+    "alias": [
+      "Valladolid"
+    ]
+  },
+  "Las Palmas": {
+    "sigla": "LPA",
+    "estadio": null,
+    "alias": [
+      "UD Las Palmas"
+    ]
+  },
+  "Leganés": {
+    "sigla": "LEG",
+    "estadio": null,
+    "alias": []
+  },
+  "Almería": {
+    "sigla": "ALM",
+    "estadio": null,
+    "alias": []
+  },
+  "Cádiz": {
+    "sigla": "CAD",
+    "estadio": null,
+    "alias": []
+  },
+  "Granada": {
+    "sigla": "GRA",
+    "estadio": null,
+    "alias": []
+  },
+  "Eibar": {
+    "sigla": "EIB",
+    "estadio": null,
+    "alias": []
+  },
+  "Sporting de Gijón": {
+    "sigla": "SPO",
+    "estadio": null,
+    "alias": [
+      "Sporting Gijón"
+    ]
+  },
+  "Real Zaragoza": {
+    "sigla": "ZAR",
+    "estadio": null,
+    "alias": [
+      "Zaragoza"
+    ]
+  },
+  "Albacete": {
+    "sigla": "ALB",
+    "estadio": null,
+    "alias": []
+  },
+  "Burgos": {
+    "sigla": "BUR",
+    "estadio": null,
+    "alias": []
+  },
+  "Castellón": {
+    "sigla": "CAS",
+    "estadio": null,
+    "alias": []
+  },
+  "Córdoba": {
+    "sigla": "COR",
+    "estadio": null,
+    "alias": []
+  },
+  "Huesca": {
+    "sigla": "HUE",
+    "estadio": null,
+    "alias": []
+  },
+  "Mirandés": {
+    "sigla": "MIR",
+    "estadio": null,
+    "alias": []
+  },
+  "Tenerife": {
+    "sigla": "TEN",
+    "estadio": null,
+    "alias": []
+  },
+  "Cultural Leonesa": {
+    "sigla": "CUL",
+    "estadio": null,
+    "alias": []
+  },
+  "Ceuta": {
+    "sigla": "CEU",
+    "estadio": null,
+    "alias": []
+  },
+  "Andorra": {
+    "sigla": "AND",
+    "estadio": null,
+    "alias": []
+  },
+  "Juventus": {
+    "sigla": "JUV",
+    "estadio": null,
+    "alias": []
+  },
+  "Milan": {
+    "sigla": "MIL",
+    "estadio": null,
+    "alias": [
+      "AC Milan"
+    ]
+  },
+  "Atalanta": {
+    "sigla": "ATA",
+    "estadio": null,
+    "alias": []
+  },
+  "Bayer Leverkusen": {
+    "sigla": "B04",
+    "estadio": null,
+    "alias": [
+      "Leverkusen"
+    ]
+  },
+  "Benfica": {
+    "sigla": "BEN",
+    "estadio": null,
+    "alias": []
+  },
+  "Chelsea": {
+    "sigla": "CHE",
+    "estadio": null,
+    "alias": []
+  },
+  "Tottenham": {
+    "sigla": "TOT",
+    "estadio": null,
+    "alias": []
+  },
+  "Newcastle": {
+    "sigla": "NEW",
+    "estadio": null,
+    "alias": []
+  },
+  "Celtic": {
+    "sigla": "CLT",
+    "estadio": null,
+    "alias": []
+  },
+  "Ajax": {
+    "sigla": "AJA",
+    "estadio": null,
+    "alias": []
+  },
+  "Mónaco": {
+    "sigla": "MON",
+    "estadio": null,
+    "alias": [
+      "Monaco"
+    ]
+  },
+  "Marsella": {
+    "sigla": "OMA",
+    "estadio": null,
+    "alias": [
+      "Olympique de Marsella"
+    ]
+  },
+  "Olympiacos": {
+    "sigla": "OLY",
+    "estadio": null,
+    "alias": []
+  },
+  "Salzburgo": {
+    "sigla": "SAL",
+    "estadio": null,
+    "alias": [
+      "Red Bull Salzburg"
+    ]
+  },
+  "Ferencvaros": {
+    "sigla": "FTC",
+    "estadio": null,
+    "alias": [
+      "Ferencváros"
+    ]
+  },
+  "Fiorentina": {
+    "sigla": "FIO",
+    "estadio": null,
+    "alias": []
+  },
+  "Schalke 04": {
+    "sigla": "S04",
+    "estadio": null,
+    "alias": [
+      "Schalke"
+    ]
+  },
+  "Al Hilal": {
+    "sigla": "HIL",
+    "estadio": null,
+    "alias": []
+  },
+  "Pachuca": {
+    "sigla": "PAC",
+    "estadio": null,
+    "alias": []
+  }
+}
